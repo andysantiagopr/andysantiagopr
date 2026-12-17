@@ -16,4 +16,4 @@ I'm developing my engineering skills through hands-on projects, circuit simulati
 - PE-01 — DC-DC Buck Converter
 
 ### 📫 Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/angel-santiago-pr)
+- 💼 [LinkedIn](https://www.linkedin.com/in/angelsantiagopr)
