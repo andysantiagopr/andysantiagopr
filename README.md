@@ -1,12 +1,9 @@
 ## Hi, I’m Angel 👋
 
-I’m a software engineer focused on **JavaScript, Node.js, and backend development**.  
-I enjoy building systems end-to-end — from raw HTTP requests to APIs and frontend behavior.
+I'm an Electrical Engineering student at the University of San Diego with an interest in power electronics, circuit design, and embedded systems.
 
 ### 🔧 Currently working on
-- Backend projects with **Node.js & Express**
-- RESTful API design
-- Strengthening JavaScript fundamentals through hands-on projects
+- PE-01 — DC-DC Buck Converter
 
 ### 📫 Connect
 - 💼 LinkedIn: https://www.linkedin.com/in/angel-santiago-pr  
